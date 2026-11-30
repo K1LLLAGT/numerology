@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "schema": "Each entry: essence (one line), strengths[], challenges[], and role-specific readings with question. Roles: default, life_path, expression, soul_urge, personality, birthday, attitude, maturity, pinnacle, personal_year. Missing roles fall back to default.",
+  "numbers": {
+    "1": {
+      "essence": "Independent will and the courage to begin.",
+      "strengths": ["Leadership", "Originality", "Decisiveness", "Courage", "Drive"],
+      "challenges": ["Impatience with others' pace", "Difficulty collaborating", "Using independence as armour against vulnerability"],
+      "roles": {
+        "default": {
+          "reading": "One is the number of original thought and self-directed action. It carries the energy of initiation — the moment before the first step of a long walk is taken. At its heart, 1 is about learning to trust your own perspective and move forward without needing the world's permission.",
+          "question": "Where in your life are you waiting for external permission to begin something that is already yours to start?"
+        },
+        "life_path": {
+          "reading": "Your life unfolds as a series of firsts — first attempts, first breakthroughs, ventures that others haven't tried yet. The world asks you, more than most, to become genuinely yourself rather than a reflection of what's expected. The challenge is not a lack of ambition but learning that leading doesn't require leaving people behind.",
+          "question": "What is one place in your life where you have been following someone else's script, and what would your own look like?"
+        },
+        "expression": {
+          "reading": "Your natural mode is bold, direct, and individual. You are most effective when setting direction rather than implementing others' plans. The work is to develop enough patience with your own imperfections to stay in a project long enough to finish it.",
+          "question": "When you look at your most satisfying work, did it happen when you were trying to meet a standard, or when you let yourself lead?"
+        },
+        "soul_urge": {
+          "reading": "What you most deeply want is autonomy — the feeling that your choices are truly yours. Recognition matters, but only the kind that acknowledges what makes you distinct. You are driven not by competition so much as by an internal standard you can feel but rarely fully articulate.",
+          "question": "If no one were watching, what kind of work or life would you still choose to pursue?"
+        },
+        "personality": {
+          "reading": "The face you show the world is capable and confident — perhaps more so than you feel inside. Others often look to you first when something needs to be decided. The gap between how capable you appear and how uncertain you sometimes feel is itself a kind of creative tension worth sitting with.",
+          "question": "How does the gap between how you appear to others and how you feel privately shape the choices you make?"
+        },
+        "birthday": {
+          "reading": "The 1 as a birthday number gives you a natural confidence in your own instincts. You often know what you think before you know why — and that directness can be a genuine asset when you trust it rather than second-guess it.",
+          "question": "In what situations do you override your first instinct, and is that override usually helpful?"
+        },
+        "attitude": {
+          "reading": "Your first approach to any new situation is typically independent: assess it yourself before asking for input. This can look like confidence from the outside, though it sometimes comes from an unwillingness to appear uncertain.",
+          "question": "When was the last time you asked for help at the beginning of something rather than after things became difficult?"
+        },
+        "maturity": {
+          "reading": "As you move toward your fuller self, the qualities of 1 — originality, self-direction, and initiative — become increasingly central. The later chapters of your life invite you to build something genuinely your own, without apology.",
+          "question": "What have you been building toward that you've told yourself was too ambitious?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle asks you to develop independence and initiative. It is a period where the world will, one way or another, nudge you toward self-reliance and original action — sometimes by removing the structures you had been leaning on.",
+          "question": "What would you be doing right now if you assumed no one else was going to do it for you?"
+        },
+        "personal_year": {
+          "reading": "A personal year 1 is a threshold year — the opening chapter of a new nine-year cycle. What you begin now carries unusual staying power. Act on your own instincts rather than consensus; plant seeds without needing to see the full harvest yet.",
+          "question": "What one new direction could you begin right now, even at a small scale, that reflects who you are becoming rather than who you have been?"
+        }
+      }
+    },
+    "2": {
+      "essence": "Sensitivity, partnership, and the strength in yielding.",
+      "strengths": ["Empathy", "Diplomacy", "Attention to detail", "Patience", "Intuition"],
+      "challenges": ["Over-accommodation", "Absorbing others' emotions as your own", "Waiting for the perfect moment until it passes"],
+      "roles": {
+        "default": {
+          "reading": "Two holds the energy of relationship — not only romantic connection but the recognition that growth often happens in the space between two perspectives. It is the number that understands nuance, hears what is unspoken, and finds meaning in the quiet places others rush past.",
+          "question": "Where are you holding back from expressing a need or opinion because you don't want to disturb the balance?"
+        },
+        "life_path": {
+          "reading": "Your life's deepest work takes place in the realm of connection — learning not only to give generously but to receive gracefully. The world often undervalues the kind of intelligence you carry: the ability to hold two opposing truths at once and find the resolution neither side had seen. Your power is real; it simply doesn't announce itself.",
+          "question": "In what relationships do you consistently give more than you receive, and what stops you from naming that imbalance?"
+        },
+        "expression": {
+          "reading": "You express yourself most naturally through collaboration, support, and the kind of careful listening that makes others feel genuinely heard. Your work often appears in the background — but without it, the foreground wouldn't hold. Learning to claim credit for what you contribute is part of the development.",
+          "question": "What contribution have you made recently that went unacknowledged, and what would it mean to acknowledge it yourself?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want harmony — not conflict-free living, but a sense that the relationships in your life are genuinely mutual. You are most alive when you feel deeply connected, and most diminished when you sense you are performing closeness rather than experiencing it.",
+          "question": "In which relationship do you feel most fully yourself, and what makes that possible?"
+        },
+        "personality": {
+          "reading": "To others, you appear approachable, careful, and attuned. People often feel immediately at ease with you, sensing that you will not judge them too quickly. The shadow side is that this calm surface can make it harder for others to know when you are struggling.",
+          "question": "How do you let the people close to you know when you need something?"
+        },
+        "birthday": {
+          "reading": "The 2 birthday number gives you a finely tuned sensitivity to the people around you. This is a gift in environments that reward attunement, and a strain in those that reward volume. Learning to trust the intelligence of your nervous system rather than override it is part of your work.",
+          "question": "What does your body tell you about a person or situation before your mind catches up?"
+        },
+        "attitude": {
+          "reading": "Your initial approach to any situation is to observe before acting — taking the temperature of the room, understanding the dynamics, and looking for a path that doesn't require unnecessary friction. This is often wiser than it looks from the outside.",
+          "question": "When do you hold back your perspective not from wisdom but from the fear of being wrong?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life invites you into deeper and more equal partnerships — with people, with causes, with the quieter dimensions of yourself. The 2 maturity asks you to stop treating sensitivity as a liability and start treating it as the kind of wisdom it actually is.",
+          "question": "What relationship or collaboration are you ready to invest in more fully?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle asks for patience and cooperation. It is not a period of dramatic solo achievement but of building something with others — and of developing the internal quiet that lets you work through interpersonal difficulties without losing yourself.",
+          "question": "What would you be able to build if you were willing to share the credit fully?"
+        },
+        "personal_year": {
+          "reading": "A personal year 2 asks you to tend what was planted in the previous year rather than rushing toward new beginnings. It is a year of patience, careful attention, and deepening — in relationships, in work, and in your understanding of what you actually want.",
+          "question": "What have you started that deserves more consistent attention than you have been giving it?"
+        }
+      }
+    },
+    "3": {
+      "essence": "Creative expression, joy, and the gift of making ideas visible.",
+      "strengths": ["Creativity", "Expressiveness", "Optimism", "Social ease", "Wit"],
+      "challenges": ["Scattered attention", "Using humour or charm to avoid depth", "Difficulty with sustained effort"],
+      "roles": {
+        "default": {
+          "reading": "Three is the number that transforms inner experience into outer form — through words, art, music, or conversation. It carries a natural warmth and an ability to lift a room, though the same sensitivity that fuels creativity can scatter focus if left unanchored.",
+          "question": "What creative impulse have you been setting aside for 'when the time is right,' and what would it take to begin it now?"
+        },
+        "life_path": {
+          "reading": "Your life's thread is creative expression — the ongoing work of making your inner world visible in some form that others can receive. This doesn't require a traditional artistic career; it asks that you bring genuine expressiveness into whatever you do. The challenge is following through: the 3 energy generates ideas with ease but can underestimate the value of finishing.",
+          "question": "What have you started and set aside that still has something worth completing?"
+        },
+        "expression": {
+          "reading": "Your natural mode is expressive, warm, and imaginative. Words, images, or forms of beauty tend to come easily to you, though the gap between inspiration and completed work is a gap you know well. Learning to treat the unglamorous middle of a project with the same energy you bring to the beginning is the central creative discipline.",
+          "question": "What would you finish if you gave yourself permission to let it be imperfect?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want to be seen — not in the sense of fame but in the sense of being genuinely recognized for what you feel and think. You are most alive when you are creating or connecting, and most diminished when you are performing a version of yourself that doesn't match what's actually happening inside.",
+          "question": "What do you want to express that you have been keeping to yourself, and who do you want to receive it?"
+        },
+        "personality": {
+          "reading": "To the world, you appear vivid, warm, and easy to be around. People enjoy your company and feel lighter after it. What they may not see is the seriousness underneath — the genuine depth of feeling that your natural lightness can obscure.",
+          "question": "Who in your life knows the less buoyant parts of you, and how did you let them in?"
+        },
+        "birthday": {
+          "reading": "The 3 birthday number gives you a natural gift for expression and social connection. Even in professional settings, your personality is an asset — people remember you and trust you more easily than you might realize.",
+          "question": "In what area of your life are you using your natural expressiveness, and in what area have you kept it too small?"
+        },
+        "attitude": {
+          "reading": "Your first instinct in any situation is to find the possibility in it — the angle, the story, the connection that could be made. This optimism is genuine and contagious; the work is making sure it doesn't bypass the parts of a situation that actually need your attention.",
+          "question": "When does your optimism serve the people around you, and when does it make them feel unheard?"
+        },
+        "maturity": {
+          "reading": "As your life matures, the 3 invites you to bring your creative and communicative gifts to their fullest expression — not to broadcast widely but to contribute meaningfully. This is the number of the late bloomer who finally gives themselves permission.",
+          "question": "What would you create or share if you no longer needed it to be received in a particular way?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle is a creative and social period — a time when your expressive capacities are heightened and opportunity comes through connection and communication. The risk is mistaking activity for depth.",
+          "question": "In all the connection and expression of this period, what are you actually trying to say?"
+        },
+        "personal_year": {
+          "reading": "A personal year 3 is a year of communication, creative expansion, and social opening. After the quiet building of the 2 year, doors open — to people, projects, and opportunities for self-expression. The invitation is to say yes without overextending.",
+          "question": "What would you create or share this year if you stopped waiting to feel ready?"
+        }
+      }
+    },
+    "4": {
+      "essence": "Discipline, structure, and the deep satisfaction of building something lasting.",
+      "strengths": ["Dependability", "Work ethic", "Precision", "Loyalty", "Practical intelligence"],
+      "challenges": ["Inflexibility", "Over-identification with productivity", "Suppressing emotion for the sake of function"],
+      "roles": {
+        "default": {
+          "reading": "Four is not about limitation — it is about the kind of focused attention that turns possibility into reality. The 4 understands that lasting things are built layer by layer, and it has the endurance to do the unglamorous work in the middle that others abandon.",
+          "question": "Is the structure in your life one you have consciously chosen, or one that has simply accumulated around you over time?"
+        },
+        "life_path": {
+          "reading": "Your life's work is the work of building — creating things, structures, relationships, and understanding that actually hold. You are at your best when you can see the shape of what you are constructing and trust that sustained effort is its own kind of intelligence. The danger is mistaking limitation for wisdom, or efficiency for living well.",
+          "question": "What are you building right now, and is the process itself something you want to be doing?"
+        },
+        "expression": {
+          "reading": "Your natural mode is thorough, reliable, and grounded. You bring a quality of steady presence to whatever you undertake — people know they can count on you to follow through. The development is toward flexibility: allowing the unexpected to reshape the plan rather than holding the plan against the unexpected.",
+          "question": "What has surprised you recently, and how did you let it change your approach?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want security — not in the passive sense but the deep satisfaction of knowing that what you have built is real and that you belong to something stable. You are most at peace when the work is proceeding, the foundations are sound, and the people around you are genuinely well.",
+          "question": "What would it mean to feel truly secure — and is that feeling available to you in ways you haven't yet tried?"
+        },
+        "personality": {
+          "reading": "To others, you appear steady, capable, and trustworthy — the person in the room who will actually do what they said they would. What they may not see is how much effort goes into that steadiness, or how hard you work to manage the internal disorder that your external order keeps at bay.",
+          "question": "What do you let the people closest to you see that the people at a distance don't?"
+        },
+        "birthday": {
+          "reading": "The 4 birthday number gives you natural capacity for sustained effort and careful construction. You are able to work in the long game in a way that many people find genuinely difficult. The invitation is to let the work be satisfying in itself, not only in the results it produces.",
+          "question": "When was the last time you felt genuinely satisfied by the process of work, independent of the outcome?"
+        },
+        "attitude": {
+          "reading": "Your initial approach is practical: What needs to happen? What is the most direct path? This pragmatism serves you in most situations, though it can occasionally make you appear less open to possibility than you actually are.",
+          "question": "When do you override your practical instinct, and what does that feel like?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life invites you to bring your building capacity to something that matters to you deeply — not just what is useful, but what is meaningful. The 4 maturity asks what you actually want to leave behind.",
+          "question": "If you looked back from the end of your life, what built thing would you most want to have made?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle asks for hard work, attention to detail, and willingness to build without guarantees of quick reward. It is not a dramatic period but a consequential one — what you construct now has the potential to serve you for decades.",
+          "question": "What foundation are you laying right now that future-you will be grateful for?"
+        },
+        "personal_year": {
+          "reading": "A personal year 4 asks you to build — to consolidate what you have, strengthen your foundations, and do the less glamorous work that creates lasting results. It rewards consistent effort and punishes shortcuts.",
+          "question": "What do you need to put in order this year that you have been avoiding?"
+        }
+      }
+    },
+    "5": {
+      "essence": "Freedom, adaptability, and the courage to live with open hands.",
+      "strengths": ["Adaptability", "Curiosity", "Resourcefulness", "Presence", "Versatility"],
+      "challenges": ["Restlessness that prevents depth", "Difficulty with commitment", "Using change as avoidance"],
+      "roles": {
+        "default": {
+          "reading": "Five is the most dynamic of the single digits — a number of movement, change, and the experience of being fully alive in the present. It resists routine not out of carelessness but because it understands that growth lives at the edge of the familiar.",
+          "question": "Where in your life is the desire for new experience actually serving you, and where might it be protecting you from something?"
+        },
+        "life_path": {
+          "reading": "Your life's design includes multiple chapters, genuine reinvention, and an unusually wide range of experience. You are built for adaptability, and the world tends to respond well to your energy. The paradox is that real freedom — the kind you actually want — often requires a form of commitment: to a person, a place, a practice, long enough to discover what lies on the other side of the first resistance.",
+          "question": "What have you stayed with long enough to discover what you couldn't have known from the outside?"
+        },
+        "expression": {
+          "reading": "Your natural mode is dynamic, persuasive, and alive to possibility. You can communicate effectively in almost any register and read a room with unusual accuracy. The development is toward depth: allowing one or two threads to be followed all the way to their roots rather than weaving a wider and wider surface.",
+          "question": "What area of your life are you exploring broadly that you could also explore deeply?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want to be free — not from responsibility but from the particular kind of deadness that comes when experience stops being genuine. You are most alive when encountering something new, most diminished when trapped in repetition without purpose.",
+          "question": "What is the difference, for you, between freedom and escape?"
+        },
+        "personality": {
+          "reading": "To others, you appear magnetic, interesting, and hard to pin down in a way that makes you compelling rather than evasive. People are drawn to your energy. What they may underestimate is how much you are actually thinking, beneath the ease and motion.",
+          "question": "What would people be surprised to know about the depth of thought beneath your apparent ease?"
+        },
+        "birthday": {
+          "reading": "The 5 birthday number gives you an innate responsiveness to change — you adjust quickly when circumstances shift and find possibility where others see only disruption. The invitation is to also allow yourself to be changed by what you encounter, not just to move through it.",
+          "question": "When was the last time an experience genuinely changed how you see something?"
+        },
+        "attitude": {
+          "reading": "Your initial response to any new situation is curiosity: what is interesting here, what is unexpected, what can be discovered? This makes you genuinely exciting to be around and unusually good at improvisation.",
+          "question": "When does your curiosity create connection, and when does it get in the way of staying?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life invites you to bring your accumulated range of experience to bear on something you care about deeply — to channel the breadth of a 5 life into something specific and enduring.",
+          "question": "What do you know, from everything you have lived through, that you are ready to use?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle is dynamic and changeable — expect shifts in circumstances, unexpected opportunities, and the need to remain adaptable. The risk is so much movement that nothing accumulates.",
+          "question": "In a period of change, what do you want to protect and carry forward?"
+        },
+        "personal_year": {
+          "reading": "A personal year 5 brings movement — changes in work, residence, relationships, or perspective. It rewards flexibility and punishes rigidity. The year has an improvisational quality: the best opportunities may come through unexpected doors.",
+          "question": "What would you be willing to do differently this year if the right opportunity arose?"
+        }
+      }
+    },
+    "6": {
+      "essence": "Responsibility, care, and the quiet devotion that makes a home of anywhere.",
+      "strengths": ["Warmth", "Responsibility", "Nurturing", "Aesthetic sense", "Community building"],
+      "challenges": ["Perfectionism in relationships", "Over-caretaking", "Conflating love with control"],
+      "roles": {
+        "default": {
+          "reading": "Six carries the energy of love made practical — not just feeling warmly toward people but showing up for them, often at personal cost. Its highest expression is not self-sacrifice but the discovery that genuine care and genuine boundaries are not opposites.",
+          "question": "Where are you giving in ways that feel like love to you but may feel like pressure to those receiving it?"
+        },
+        "life_path": {
+          "reading": "Your life's thread runs through relationship, responsibility, and the ongoing work of making things beautiful and functional for the people around you. You are most yourself when you are caring for something or someone — but the deeper work is distinguishing genuine love from the need to be needed.",
+          "question": "What would your life look like if the people you care for genuinely didn't need you — and would that feel like relief or loss?"
+        },
+        "expression": {
+          "reading": "Your natural mode is warm, responsible, and service-oriented. You bring a quality of attentiveness to whatever you do, and people feel the difference. The development is toward allowing your own needs to exist alongside others' in the work you create.",
+          "question": "What would you make or build if it was entirely for yourself?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want to be loved and to be needed — and there is nothing wrong with either. The deeper question is whether the love you give and receive is genuinely free, or whether it is quietly conditional on performance, on being good enough, on staying needed.",
+          "question": "In your most important relationships, do you feel loved for who you are or for what you provide?"
+        },
+        "personality": {
+          "reading": "To others, you appear warm, reliable, and genuinely caring — the kind of person who notices when something is off with someone and remembers details that matter. What may be less visible is the internal standard you hold yourself and others to, and how much energy goes into managing the gap.",
+          "question": "What standard do you apply to yourself in your closest relationships that you would never apply to a friend?"
+        },
+        "birthday": {
+          "reading": "The 6 birthday number gives you a deep attunement to the needs of others and an aesthetic sensibility that makes environments feel different when you have been part of them. The invitation is to trust that your own preferences and needs are as worthy of attention as everyone else's.",
+          "question": "What do you need in your daily life that you consistently deprioritize in favour of what others need?"
+        },
+        "attitude": {
+          "reading": "Your first response in a new situation is to assess who needs what — to scan for imbalance and think about how it might be restored. This is a genuine form of intelligence that also, occasionally, pulls your attention from your own experience.",
+          "question": "What would you notice about a situation if you weren't first focused on how everyone else was doing?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life asks you to bring your capacity for love and beauty to something that also includes and nourishes you. The 6 maturity is about learning that your own flourishing is not a distraction from care — it is an expression of it.",
+          "question": "What would it look like to care for yourself with the same quality of attention you give to others?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle brings relationship and responsibility to the foreground — family, community, or creative service. It is a period where showing up for others is genuinely meaningful, though it asks that you do so without losing the thread back to yourself.",
+          "question": "Who or what are you serving in this period, and is that service also serving you?"
+        },
+        "personal_year": {
+          "reading": "A personal year 6 brings domestic and relational matters into focus — family, home, creative projects with others. It is a year of genuine responsibility that can also be one of deep satisfaction when the giving and receiving are roughly in balance.",
+          "question": "What relationship or responsibility are you ready to invest in more fully this year?"
+        }
+      }
+    },
+    "7": {
+      "essence": "Inner knowing, depth of inquiry, and the solitude that feeds understanding.",
+      "strengths": ["Analytical depth", "Intuition", "Intellectual honesty", "Inner wisdom", "Perseverance"],
+      "challenges": ["Withdrawing when closeness is needed", "Using detachment as protection", "Difficulty trusting experience over analysis"],
+      "roles": {
+        "default": {
+          "reading": "Seven is the number that asks the deeper question — not 'what is happening' but 'why.' It is naturally drawn toward the mysteries beneath the surface and finds meaning through study, contemplation, and the willingness to sit with uncertainty.",
+          "question": "What question have you been turning over privately that you haven't yet shared with anyone who could actually engage with it?"
+        },
+        "life_path": {
+          "reading": "Your life's thread is the ongoing search for understanding — of the world, of yourself, of whatever systems and mysteries you find most compelling. You are at your best when you are allowed to go deep, to work at your own pace, and to bring something genuinely refined back from the interior. The challenge is not isolation but the belief that insight and connection are mutually exclusive.",
+          "question": "What do you know, from your own experience of inquiry, that you have been reluctant to share?"
+        },
+        "expression": {
+          "reading": "Your natural mode is precise, thoughtful, and investigative. You do your best work alone or in small groups of genuine peers, and the work you produce tends to have a quality of depth that takes time to fully appreciate. The development is toward trusting that sharing what you know is part of the work, not a departure from it.",
+          "question": "What have you understood that you haven't yet found a way to communicate?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want to understand — not just to know facts but to grasp underlying patterns, hidden connections, and the nature of things beneath their surface appearance. You are most alive in the act of inquiry and most diminished when you are asked to perform certainty you don't feel.",
+          "question": "What are you currently trying to understand, and what would change if you did?"
+        },
+        "personality": {
+          "reading": "To others, you appear composed, perceptive, and somewhat mysterious — the kind of person who seems to know more than they say. People often project unusual wisdom onto you, which can feel like pressure. What they can't easily see is how genuinely uncertain you often are, and how much of your composure is active effort.",
+          "question": "What do people assume about you that isn't quite right, and have you ever tried to correct it?"
+        },
+        "birthday": {
+          "reading": "The 7 birthday number gives you a natural gift for analysis and an inner life that is unusually active. You need more solitude than most people to function well, and environments that honour that need allow you to contribute at your full capacity.",
+          "question": "What conditions allow you to do your clearest thinking, and do you protect them?"
+        },
+        "attitude": {
+          "reading": "Your initial response to a new situation is to observe and analyse before acting. You are rarely the first person to speak in a room, and your contributions tend to arrive fully formed rather than tentative. This deliberateness is genuine intelligence; the work is ensuring that reflection doesn't become indefinite postponement.",
+          "question": "What decision have you been thinking about for longer than you actually need to?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life invites you to become a genuine authority — not through credential but through the depth of understanding you have accumulated. The 7 maturity asks what you have learned from everything you have lived through, and who needs to hear it.",
+          "question": "What understanding have you arrived at through experience that is different from what you expected to find?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle is a period of inner development and deepening understanding — of yourself, your field, or the larger questions that have always drawn you. It is not a period of external drama but of significant interior work.",
+          "question": "What are you learning right now that is changing how you see your earlier life?"
+        },
+        "personal_year": {
+          "reading": "A personal year 7 is a year of reflection, study, and inner development. It asks you to slow down, to investigate rather than accumulate, and to trust that the inner work of this year will bear fruit in the next cycle.",
+          "question": "What would you study, investigate, or understand more fully if you gave yourself time for it this year?"
+        }
+      }
+    },
+    "8": {
+      "essence": "Mastery, authority, and the wisdom to use power in service of something larger.",
+      "strengths": ["Ambition", "Strategic thinking", "Resilience", "Executive capacity", "Vision"],
+      "challenges": ["Difficulty delegating", "Using achievement to measure worth", "Cycles of overreach followed by exhaustion"],
+      "roles": {
+        "default": {
+          "reading": "Eight is the number of material mastery — the understanding that resource, influence, and achievement are legitimate expressions of a life well-directed. Its deeper dimension is learning that real authority comes not from control but from integrity: the alignment of values and action over a long arc.",
+          "question": "If you removed achievement from the picture, how would you know that you are living well?"
+        },
+        "life_path": {
+          "reading": "Your life moves through cycles of ambition and power — acquiring, losing, and reconfiguring material and social resources in ways that test both your capability and your character. The world is a training ground, not primarily for wealth but for the kind of mastery that comes from understanding how things actually work. The hardest lesson is usually about the difference between power over others and power with them.",
+          "question": "What have you won that cost more than you expected, and what did that cost teach you?"
+        },
+        "expression": {
+          "reading": "Your natural mode is strategic, authoritative, and results-oriented. You work effectively at scale, have an instinct for what will succeed, and bring unusual energy to ambitious projects. The development is toward patience with process — recognizing that the most sustainable power is built slowly.",
+          "question": "What would you be willing to build that couldn't be finished quickly?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want to master something — to develop genuine capability and to have that capability recognized and put to work in a significant way. You are not purely motivated by money, though resources matter to you; what you are after is the feeling of genuine competence in the arena that matters most to you.",
+          "question": "What would mastery in the area most important to you actually look like?"
+        },
+        "personality": {
+          "reading": "To others, you appear powerful, capable, and in command — which can make you seem more certain than you actually feel. People come to you with big problems, and you tend to solve them. The shadow is that this competence can become an identity that is difficult to allow others to challenge or exceed.",
+          "question": "Who in your life are you allowing to be more capable than you, and what does that feel like?"
+        },
+        "birthday": {
+          "reading": "The 8 birthday number gives you a natural capacity for handling material and organizational complexity. You understand intuitively how systems work and what they need. The invitation is to use this gift in service of something you genuinely care about rather than simply something that rewards it.",
+          "question": "What system — organizational, creative, or personal — do you most want to build or repair?"
+        },
+        "attitude": {
+          "reading": "Your first approach to any situation is executive: assess what needs to happen, who needs to do it, and what result is expected. This directness is effective and sometimes runs ahead of the relational intelligence that makes it sustainable.",
+          "question": "In a recent situation where you got the result you wanted, what did you not pay attention to in getting there?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life asks you to bring your accumulated power — financial, social, intellectual — to bear on something larger than your own advancement. The 8 maturity is a stewardship number: what will you do with what you have built?",
+          "question": "What would it mean to use your resources and influence in a way that outlasts you?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle brings material and professional matters to the foreground — opportunities for advancement, financial growth, or the development of significant authority. It rewards ambition coupled with integrity.",
+          "question": "What professional or material achievement are you working toward, and what are you willing to pay for it?"
+        },
+        "personal_year": {
+          "reading": "A personal year 8 brings opportunities for material and professional advancement — a year where the effort of previous cycles can be harvested. It rewards strategic thinking and clear intention. The caution is overextension.",
+          "question": "What opportunity are you ready to claim this year, and what preparation does it still require?"
+        }
+      }
+    },
+    "9": {
+      "essence": "Wisdom earned through experience, universality, and the grace of release.",
+      "strengths": ["Compassion", "Breadth of vision", "Artistic sensitivity", "Wisdom", "Generosity"],
+      "challenges": ["Difficulty with endings", "Martyrdom", "Keeping too wide a view to attend to the immediate"],
+      "roles": {
+        "default": {
+          "reading": "Nine holds the accumulated understanding of all the numbers that precede it. It is naturally drawn to meaning larger than the self — to art, service, justice, or the alleviation of suffering. Its most difficult work is letting go: of relationships that have run their course, of identities built in earlier years.",
+          "question": "What are you holding on to that your own deeper knowing has already told you it is time to release?"
+        },
+        "life_path": {
+          "reading": "Your life is shaped by an unusually wide sense of what matters — the suffering of people you have never met can genuinely affect you, and you feel the pull of the universal alongside the particular. The work is not to diminish that largeness but to find the specific forms through which it can actually be useful. Completion — of projects, relationships, and phases of life — is a core skill this life is teaching.",
+          "question": "What completion have you been postponing, and what would it free you to do?"
+        },
+        "expression": {
+          "reading": "Your natural mode is compassionate, inclusive, and drawn to the larger picture. You communicate most powerfully when you are speaking from genuine understanding rather than performed wisdom — when experience, not just principle, is behind what you say.",
+          "question": "What do you know from actual lived experience that most people around you have only read about?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want to contribute to something that matters beyond your own story. Recognition is less important to you than impact — though the work is ensuring that this genuine universality doesn't become a way of avoiding the specific, embodied life in front of you.",
+          "question": "In what specific, immediate form can the larger thing you care about be expressed today?"
+        },
+        "personality": {
+          "reading": "To others, you appear generous, philosophically inclined, and unusually non-judgemental — the kind of person who has clearly been through things and emerged with equanimity rather than bitterness. What they may not see is how much is required to maintain that equanimity.",
+          "question": "What do you carry that people around you don't know about, and what would it mean to set some of it down?"
+        },
+        "birthday": {
+          "reading": "The 9 birthday number gives you a natural capacity for empathy and a wide perspective that most people acquire, if at all, only late in life. You may have encountered difficulty young that most people encounter much later — and emerged from it more capacious rather than less.",
+          "question": "What difficulty in your past has given you something you wouldn't have otherwise had?"
+        },
+        "attitude": {
+          "reading": "Your initial response to any situation is to look for its broader meaning — what it represents, what it connects to, what it asks of the larger human story. This can make you an extraordinary source of perspective and an occasional source of frustration for people who want immediate practical action.",
+          "question": "When does your tendency to see the big picture help the people around you, and when does it make them feel unmet in the immediate?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life invites you into genuine elder territory — the kind of wisdom that only comes from having lived through enough to understand it. The 9 maturity is a gift to give rather than a destination to reach.",
+          "question": "What do you understand about how life works that you are ready to offer to people coming up behind you?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle is a period of culmination, service, and completing long arcs. It may involve major endings — of relationships, careers, or phases of identity — that make room for something genuinely new.",
+          "question": "What is ending in your life right now, and what does the ending make possible?"
+        },
+        "personal_year": {
+          "reading": "A personal year 9 is the closing chapter of a nine-year cycle — a year of completion, release, and clearing. What you let go of this year creates the space for genuine new beginnings in the year that follows. This is a year for finishing, not starting.",
+          "question": "What from the past nine years are you ready to let go of completely?"
+        }
+      }
+    },
+    "11": {
+      "essence": "Inspired vision, heightened sensitivity, and the responsibility of living between worlds.",
+      "strengths": ["Intuition", "Idealism", "Inspirational presence", "Emotional depth", "Creative vision"],
+      "challenges": ["Nervous intensity", "The gap between potential and self-trust", "Being drained by environments that don't match the internal register"],
+      "roles": {
+        "default": {
+          "reading": "Eleven is a master number, which means not that life is easier but that it is lived at a higher amplitude — the insights and the pressures run deeper. The 11 carries an extraordinary capacity for intuition and inspiration, often receiving ideas before they can be explained. The fundamental tension is between the visionary and the vulnerable.",
+          "question": "Where in your life do you consistently sense something that others around you don't seem to notice, and what do you do with that knowing?"
+        },
+        "life_path": {
+          "reading": "Your life is structured around the tension between the visionary and the vulnerable — you receive impressions, insights, and inspirations that arrive faster than you can ground them, and the work of this life is developing the internal stability that allows you to hold that gift without being overwhelmed by it. When the tension resolves, you become a genuinely clarifying presence for others.",
+          "question": "What would you be able to offer others if you trusted your own perception more fully?"
+        },
+        "expression": {
+          "reading": "Your natural mode is inspired, emotionally resonant, and capable of genuine illumination. At your best, you don't just communicate information — you shift how people see things. The development is toward consistency: the ability to access that inspired quality when you choose rather than only when it arrives.",
+          "question": "What would it mean to treat your intuitive knowing as a craft rather than a gift?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want to live in accordance with something you can feel but not always name — a sense of meaning, purpose, or connection to something larger than everyday life. You are most alive when inspiration is active and most diminished when you are asked to operate purely in the practical.",
+          "question": "What would your daily life look like if it were more fully organized around what you actually find meaningful?"
+        },
+        "personality": {
+          "reading": "To others, you appear perceptive, intense, and unusually attuned — the kind of person who seems to understand more about a situation than they should be able to from the information available. This can be both magnetizing and unnerving to people who prefer their internal landscape private.",
+          "question": "What do you pick up about people that you rarely share with them directly, and why?"
+        },
+        "birthday": {
+          "reading": "The 11 birthday number gives you an unusual degree of sensitivity to your environment — to the emotional undercurrents in a room, to the unspoken dimensions of a conversation. This requires both good boundaries and time alone to process.",
+          "question": "What environments allow you to feel fully yourself, and what environments deplete you in ways you don't always recognize immediately?"
+        },
+        "attitude": {
+          "reading": "Your initial approach is intuitive and visionary — you often see the larger pattern of a situation before the details have resolved. This can be ahead of the room in useful ways and occasionally out of step with where others are.",
+          "question": "When your intuitive read of a situation has been right but unwelcome, how have you handled that?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life asks you to become a genuine channel for the kind of vision and inspiration that has always moved through you — to trust it enough to offer it, in whatever form makes sense.",
+          "question": "What inspired vision have you been treating as too fragile or too uncertain to share?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle activates the visionary dimension of the 11 — a period of heightened intuition, creative inspiration, and the potential for genuine insight. The challenge is translating vision into form.",
+          "question": "What inspired idea that you have been holding internally are you ready to begin bringing into the world?"
+        },
+        "personal_year": {
+          "reading": "A personal year 11 is a heightened year — more intense than the 2 year it rests on, calling for attentiveness to your own inner guidance. Trust what you receive rather than what convention says should be next.",
+          "question": "What is your intuition telling you about this year that your more cautious mind has been overriding?"
+        }
+      }
+    },
+    "22": {
+      "essence": "Visionary practicality — the rare capacity to build large structures in the real world.",
+      "strengths": ["Visionary thinking married to practical execution", "Long-range planning", "Organizational capacity", "Discipline", "The ability to inspire at scale"],
+      "challenges": ["The weight of what feels possible versus what is currently resourced", "Defaulting to ordinary 4 energy when the larger vision feels too exposed", "Difficulty delegating"],
+      "roles": {
+        "default": {
+          "reading": "Twenty-two amplifies the 4's building energy with the vision of the 11. If 4 builds a house and 11 imagines a city, 22 can actually construct institutions, movements, or systems that last beyond any individual life. The 22 is a stewardship number, calling the person who carries it to work in service of something larger than their own comfort.",
+          "question": "What large-scale contribution do you sense you are capable of making that you have been treating as a fantasy rather than a plan?"
+        },
+        "life_path": {
+          "reading": "Your life carries the potential for significant, lasting contribution — not necessarily in a famous or visible way, but in the sense of building something that genuinely changes what is possible for others. The tension is between the grandeur of what you feel capable of and the dailiness of what actually gets built. The 22 life path is built incrementally, often over decades.",
+          "question": "What are you building that you would be willing to work on for the next decade without guarantee of recognition?"
+        },
+        "expression": {
+          "reading": "Your natural mode combines strategic vision with practical execution — you understand both what needs to be built and how to build it. You work best on a large canvas, with real stakes and real resources. The development is toward patience with the gap between vision and current reality.",
+          "question": "What step toward your largest vision could you take this month?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want to build something that matters — not just to you but to a larger community or future. You are not primarily motivated by personal recognition, though you need to feel that the work is genuinely significant. The frustration comes when you are confined to work that is too small for your capacity.",
+          "question": "What would it mean to make your daily work genuinely commensurate with what you are capable of?"
+        },
+        "personality": {
+          "reading": "To others, you appear purposeful, capable, and operating at a scale that can be both inspiring and slightly imposing. People sense that you are working toward something larger than the immediate, and that quality lends you authority even when you haven't claimed it.",
+          "question": "Who do you need to tell about your larger vision for it to become more real?"
+        },
+        "birthday": {
+          "reading": "The 22 birthday number gives you an unusual combination of visionary capacity and practical intelligence. You are most effective in contexts where both are required — where the dream needs an architect as well as an engineer.",
+          "question": "What problem in the world do you have both the vision and the practical capacity to work on?"
+        },
+        "attitude": {
+          "reading": "Your initial approach is to see the larger structure first — the system, the long arc, the design that could make all the specific decisions coherent. This is an extraordinary gift that works best when paired with genuine attentiveness to the people in the immediate.",
+          "question": "How do you stay connected to the specific human reality of what you are building at scale?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life asks you to bring your most ambitious capacities to bear on work that will outlast you. The 22 maturity is a rare invitation to genuine legacy — not monument but living institution.",
+          "question": "What would you build if you weren't limited by what you currently have access to?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle activates the master builder — a period where large-scale projects, organizational vision, and genuine institutional contribution become possible. The key is matching ambition with patience.",
+          "question": "What large-scale project are you ready to begin building in earnest?"
+        },
+        "personal_year": {
+          "reading": "A personal year 22 operates at the master level — a year of ambitious building and large-scale possibility. It demands both vision and discipline, and rewards the kind of sustained effort that most years don't quite call for.",
+          "question": "What would you attempt this year if you weren't protecting yourself from the scale of it?"
+        }
+      }
+    },
+    "33": {
+      "essence": "Unconditional compassion extended to its full range.",
+      "strengths": ["Unconditional compassion", "Transformative teaching", "Creative mastery", "Healing presence"],
+      "challenges": ["Exhaustion from carrying others", "Difficulty with boundaries", "Expecting that love given will prevent pain"],
+      "roles": {
+        "default": {
+          "reading": "Thirty-three is the rarest master number, amplifying the 6's nurturing to a universal scale. Where 6 loves its people, 33 loves people. At its highest, it is the number of teachers, healers, and creators whose work changes how others understand what it means to be human.",
+          "question": "Where are you trying to spare someone a difficulty that is actually theirs to move through?"
+        },
+        "life_path": {
+          "reading": "Your life carries the potential for genuinely transformative presence — not because you are without fault but because you have done enough inner work to offer genuine compassion rather than performed kindness. The 33 life path is not primarily about your own achievement but about what you enable in others.",
+          "question": "Who or what have you helped become what it is, and do you allow yourself to recognize that?"
+        },
+        "expression": {
+          "reading": "Your natural mode is compassionate, creative, and capable of genuine healing — through teaching, art, or the kind of presence that makes people feel seen. The development is toward boundaries: learning that genuine love sometimes means allowing others to struggle rather than preventing the struggle.",
+          "question": "What would your most caring work look like if it included saying no?"
+        },
+        "soul_urge": {
+          "reading": "At your core, you want to love and be loved without condition — and to live in a way that is genuinely in service to that possibility. You are most alive when love is moving through you, most diminished when you are protecting yourself from connection.",
+          "question": "Where in your life is your protection preventing the very connection you want?"
+        },
+        "personality": {
+          "reading": "To others, you appear profoundly caring, non-judgemental, and unusually present. People feel genuinely seen in your company in a way that is rare. What may be less visible is how much is asked of you by that quality, and how important it is for you to have places where you can simply rest.",
+          "question": "Who do you turn to when you need the quality of presence you offer to others?"
+        },
+        "birthday": {
+          "reading": "The 33 birthday number is a rare and significant gift — an unusually deep capacity for compassion and healing. It asks that you develop equally strong boundaries and an understanding that your care is most sustainable when it flows from fullness rather than depletion.",
+          "question": "What fills you up in the way that you fill others?"
+        },
+        "attitude": {
+          "reading": "Your initial response to any situation includes an attunement to the emotional reality beneath the surface — who is hurting, who is trying, what is being left unsaid. This is both a gift and a responsibility.",
+          "question": "When you sense someone's pain in a situation, what do you do with that knowing?"
+        },
+        "maturity": {
+          "reading": "The later arc of your life asks you to bring your most compassionate capacities to their fullest expression — through teaching, creating, healing, or the kind of love that genuinely changes people rather than simply comforts them.",
+          "question": "What would your most fully expressed compassion look like in action?"
+        },
+        "pinnacle": {
+          "reading": "This pinnacle cycle activates the master teacher — a period where your capacity for compassion and healing can be brought to its fullest and most useful expression.",
+          "question": "What would you be willing to teach or offer if you trusted it was genuinely needed?"
+        },
+        "personal_year": {
+          "reading": "A personal year 33 is a year of deep compassion and creative service — a year where the quality of love you are able to give and receive reaches a new depth.",
+          "question": "What would your most loving year look like?"
+        }
+      }
+    }
+  },
+  "karmic_debts": {
+    "13": {
+      "essence": "The debt of ease avoided — reclaiming integrity through sustained effort.",
+      "strengths": ["Potential for exceptional discipline and craftsmanship once resistance is acknowledged"],
+      "challenges": ["Frustration with slow progress", "The urge to cut corners under pressure", "Feeling disproportionately burdened by tasks that should be ordinary"],
+      "reading": "The 13 karmic debt often appears where a past pattern of taking the shortcut, offloading work onto others, or abandoning commitments has left something unresolved. This debt doesn't demand punishment — it asks for the development of real work ethic, follow-through, and the willingness to do difficult things without resentment. When integrated, what remains is genuine competence and a kind of quiet dignity.",
+      "question": "Where in your life is the difficulty you face actually proportionate to the effort you are putting in?"
+    },
+    "14": {
+      "essence": "The debt of excess — finding freedom through discipline rather than through escape.",
+      "strengths": ["Genuine adaptability", "An unusually wide range of experience to draw from", "The ability to understand many kinds of people"],
+      "challenges": ["Impulsivity", "Overindulgence", "Restlessness that prevents depth", "Using movement or novelty as avoidance"],
+      "reading": "The 14 karmic debt is associated with the misuse of freedom — not in a moralistic sense, but in the pattern of seeking sensation, change, or stimulation to avoid the demands of the present moment. It calls for the development of genuine moderation: not denial, but the kind of measured engagement that allows pleasures to be fully savoured rather than frantically chased.",
+      "question": "Where is your appetite for change or stimulation actually enlarging your life, and where is it preventing you from staying long enough to receive something?"
+    },
+    "16": {
+      "essence": "The debt of ego over love — rebuilding identity on more honest foundations.",
+      "strengths": ["Unusual depth of self-knowledge", "The capacity for genuine humility", "A rebuilt sense of self that can't be threatened by circumstance"],
+      "challenges": ["Fear of loss", "Over-attachment to image or status", "Relationships built on the need to be seen a certain way rather than known truly"],
+      "reading": "The 16 karmic debt appears where there has been a previous pattern of placing personal ego, status, or romantic idealization above genuine connection. It often manifests as sudden disruptions — endings, losses, or circumstances that strip away false identities. These disruptions are not punishments; they are invitations to discover which parts of the self remain when external structures fall away.",
+      "question": "What aspect of your current identity depends on something external to sustain it, and what would it mean to find that security inward?"
+    },
+    "19": {
+      "essence": "The debt of self-sufficiency — learning to give and receive in equal measure.",
+      "strengths": ["Authentic leadership that empowers rather than dominates", "Genuine self-reliance balanced with the capacity for real connection"],
+      "challenges": ["Difficulty asking for or accepting help", "Using self-sufficiency as a barrier", "The loneliness of independence taken too far"],
+      "reading": "The 19 karmic debt involves a past pattern of using independence or authority in ways that left others behind, or of refusing help in ways that isolated the self. It calls for the humbling recognition that strength and interdependence are not opposites. The person with 19 often finds that their most significant breakthroughs come through relationship rather than solitary effort.",
+      "question": "Where in your life are you refusing help that would actually make you stronger, and what would it mean to accept it?"
+    }
+  }
+}

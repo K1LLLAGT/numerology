@@ -1,4 +1,148 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- App -->
     <string name="app_name">Numeris</string>
+    <string name="app_tagline">A reflection tool for the numbers in your name and birth date</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to Numeris</string>
+    <string name="onboarding_welcome_body">Numeris calculates and interprets numerology charts from your name and birth date. Everything stays on your device — no account, no network, no data collected.</string>
+    <string name="onboarding_name_label">Full birth name</string>
+    <string name="onboarding_name_hint">As it appears on your birth certificate</string>
+    <string name="onboarding_birthdate_label">Birth date</string>
+    <string name="onboarding_system_label">Numerology system</string>
+    <string name="onboarding_system_pythagorean">Pythagorean</string>
+    <string name="onboarding_system_chaldean">Chaldean</string>
+    <string name="onboarding_y_rule_label">Treat Y as a vowel</string>
+    <string name="onboarding_y_rule_auto">Auto (context-dependent)</string>
+    <string name="onboarding_y_rule_always">Always</string>
+    <string name="onboarding_y_rule_never">Never</string>
+    <string name="onboarding_y_rule_explanation">In auto mode, Y is treated as a vowel when neither adjacent letter in the same name is a standard vowel. For example, the Y in "Gregory" becomes a vowel because it is flanked by R and the end of the word — neither of which is a vowel.</string>
+    <string name="onboarding_cta">Calculate my chart</string>
+
+    <!-- Role labels -->
+    <string name="role_life_path">Life Path</string>
+    <string name="role_expression">Expression</string>
+    <string name="role_soul_urge">Soul Urge</string>
+    <string name="role_personality">Personality</string>
+    <string name="role_birthday">Birthday</string>
+    <string name="role_attitude">Attitude</string>
+    <string name="role_maturity">Maturity</string>
+    <string name="role_balance">Balance</string>
+    <string name="role_cornerstone">Cornerstone</string>
+    <string name="role_capstone">Capstone</string>
+    <string name="role_first_vowel">First Vowel</string>
+    <string name="role_hidden_passion">Hidden Passion</string>
+    <string name="role_karmic_lessons">Karmic Lessons</string>
+    <string name="role_subconscious_self">Subconscious Self</string>
+    <string name="role_planes">Planes of Expression</string>
+    <string name="role_pinnacles">Pinnacles &amp; Challenges</string>
+    <string name="role_personal_cycles">Personal Cycles</string>
+    <string name="role_compatibility">Compatibility</string>
+
+    <!-- Role short descriptions -->
+    <string name="role_life_path_desc">The core theme of your life\'s journey, derived from your birth date</string>
+    <string name="role_expression_desc">Your natural talents and the qualities you are here to develop and express</string>
+    <string name="role_soul_urge_desc">Your deepest motivations and what genuinely satisfies you</string>
+    <string name="role_personality_desc">The qualities others first perceive in you</string>
+    <string name="role_birthday_desc">A secondary influence from the day you were born</string>
+    <string name="role_attitude_desc">Your instinctive first response to the world</string>
+    <string name="role_maturity_desc">The number that becomes more prominent in the second half of life</string>
+    <string name="role_balance_desc">Your approach to navigating difficulty and imbalance</string>
+    <string name="role_cornerstone_desc">The energy of the first letter of your first name</string>
+    <string name="role_capstone_desc">The energy of the last letter of your first name</string>
+    <string name="role_first_vowel_desc">The first vowel of your name, hinting at a core inner motivation</string>
+    <string name="role_hidden_passion_desc">The letter value that appears most often, showing a persistent strength or preoccupation</string>
+    <string name="role_karmic_lessons_desc">Digit values absent from your name, pointing toward areas of potential growth</string>
+    <string name="role_subconscious_self_desc">How instinctively you respond when unexpected pressure arrives</string>
+
+    <!-- Planes of expression labels -->
+    <string name="plane_mental">Mental</string>
+    <string name="plane_physical">Physical</string>
+    <string name="plane_emotional">Emotional</string>
+    <string name="plane_intuitive">Intuitive</string>
+
+    <!-- Pinnacle / Challenge labels -->
+    <string name="pinnacle_label">Pinnacle %1$d</string>
+    <string name="challenge_label">Challenge %1$d</string>
+    <string name="pinnacle_ages_range">Ages %1$d – %2$d</string>
+    <string name="pinnacle_ages_ongoing">Age %1$d onward</string>
+    <string name="pinnacle_you_are_here">You are here</string>
+
+    <!-- Personal cycles -->
+    <string name="personal_year_label">Personal Year %1$d</string>
+    <string name="personal_month_label">Personal Month %1$d</string>
+    <string name="personal_day_label">Personal Day %1$d</string>
+
+    <!-- Karmic indicator -->
+    <string name="karmic_debt_label">Karmic Debt %1$d</string>
+    <string name="master_number_label">Master Number</string>
+
+    <!-- Compatibility -->
+    <string name="compatibility_score_label">Compatibility Score</string>
+    <string name="compatibility_grade_a">Exceptional resonance</string>
+    <string name="compatibility_grade_b">Strong natural harmony</string>
+    <string name="compatibility_grade_c">Complementary energies</string>
+    <string name="compatibility_grade_d">Meaningful differences</string>
+
+    <!-- Reading card / share -->
+    <string name="share_reading_title">My Numeris Reading</string>
+    <string name="share_via">Share via…</string>
+    <string name="export_pdf">Export as PDF</string>
+    <string name="export_image">Save as image</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">Follow system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_numerology">Numerology</string>
+    <string name="settings_data">Data</string>
+    <string name="settings_export_data">Export all data</string>
+    <string name="settings_import_data">Import data</string>
+    <string name="settings_delete_all">Delete all data</string>
+    <string name="settings_delete_all_confirm">This will permanently delete all saved profiles and cannot be undone. Continue?</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_daily_notification">Daily number notification</string>
+    <string name="settings_daily_notification_desc">A morning reminder showing your personal day number</string>
+    <string name="settings_notification_time">Notification time</string>
+
+    <!-- About / disclaimer -->
+    <string name="about_title">About Numeris</string>
+    <string name="disclaimer_heading">About this app</string>
+    <string name="disclaimer_body">Numeris calculates and presents numerology readings based on your name and birth date. Numerology is a reflective and interpretive tradition — this app is intended for personal exploration, self-reflection, and entertainment.\n\nNumeris makes no factual claims about your character, destiny, health, relationships, or future. No interpretation in this app constitutes medical, legal, financial, or psychological advice. The numbers are a prompt for reflection, not a verdict.\n\nAll data you enter remains entirely on your device. Numeris has no network access, collects nothing, and shares nothing.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_open_source">This app is open source.</string>
+
+    <!-- Profiles -->
+    <string name="profiles_title">Profiles</string>
+    <string name="profile_me">Me</string>
+    <string name="profile_add">Add person</string>
+    <string name="profile_edit">Edit</string>
+    <string name="profile_delete">Delete profile</string>
+    <string name="profile_delete_confirm">Delete this profile? This cannot be undone.</string>
+    <string name="profile_compare">Compare</string>
+
+    <!-- Name analyzer -->
+    <string name="analyzer_title">Name Analyzer</string>
+    <string name="analyzer_hint">Enter a name, business name, or word</string>
+    <string name="analyzer_cta">Analyze</string>
+
+    <!-- General UI -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_back">Back</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="label_or">or</string>
+    <string name="missing_number_label">Missing %1$d</string>
+    <string name="no_karmic_lessons">No missing numbers — all digits 1–9 appear in this name</string>
+
+    <!-- Notification channel -->
+    <string name="notification_channel_daily_name">Daily number</string>
+    <string name="notification_channel_daily_desc">Your personal day number each morning</string>
+    <string name="notification_daily_title">Your personal day: %1$d</string>
 </resources>
