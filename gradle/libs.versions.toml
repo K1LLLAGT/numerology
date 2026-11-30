@@ -29,7 +29,7 @@ espresso            = "3.6.1"
 mockito             = "5.14.2"
 mockitoKotlin       = "5.4.0"
 archCoreTesting     = "2.2.0"
-detekt              = "1.23.7"
+detekt              = "1.23.8"
 
 [libraries]
 androidx-core-ktx              = { group = "androidx.core",             name = "core-ktx",                   version.ref = "coreKtx" }
