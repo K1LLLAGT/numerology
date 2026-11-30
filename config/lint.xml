@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Only lint issue IDs known to this AGP version are listed below. -->
+
+    <!-- OkHttp/Retrofit not used; these would be false positives -->
+    <issue id="AllowBackup" severity="error" />
+    <issue id="HardcodedDebugMode" severity="error" />
+    <issue id="UnusedResources" severity="warning" />
+    <issue id="ObsoleteLintCustomCheck" severity="warning" />
+
+    <!-- We use AGP-managed signing; warn on plain-text passwords -->
+    <issue id="PackagedPrivateKey" severity="error" />
+    <issue id="SignatureOrSystemPermissions" severity="error" />
+
+    <!-- Accessibility -->
+    <issue id="ContentDescription" severity="warning" />
+
+    <!-- Translation completeness (en-only app for now) -->
+    <issue id="MissingTranslation" severity="ignore" />
+    <issue id="ExtraTranslation" severity="ignore" />
+</lint>

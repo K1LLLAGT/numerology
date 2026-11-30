@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Phase 3 will replace this with the full Numeris design system -->
-    <style name="Theme.Numeris" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Full-screen splash: ink background + gold icon, no action bar.
+         core-splashscreen reads windowSplashScreenBackground / windowSplashScreenAnimatedIcon. -->
+    <style name="Theme.Numeris.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0E0E16</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenIconBackgroundColor">#0E0E16</item>
+        <item name="postSplashScreenTheme">@style/Theme.Numeris</item>
+    </style>
+
+    <!-- Main activity theme — edge-to-edge, no system action bar.
+         Compose owns all chrome via Scaffold / SystemBarsPadding. -->
+    <style name="Theme.Numeris" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#0E0E16</item>
+        <item name="android:statusBarColor">#00000000</item>
+        <item name="android:navigationBarColor">#00000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
 </resources>

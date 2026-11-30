@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude Room WAL / SHM temp files from backup to avoid corruption on restore. -->
+    <exclude domain="database" path="." />
+    <!-- DataStore prefs are included; they hold only user settings, no PII. -->
+</full-backup-content>

@@ -4,37 +4,36 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.material3.windowsizeclass.ExperimentalMaterial3WindowSizeClassApi
+import androidx.compose.material3.windowsizeclass.calculateWindowSizeClass
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import net.k1lllagt.numerology.data.prefs.UserPreferencesRepository
+import net.k1lllagt.numerology.ui.NumerisNavGraph
+import net.k1lllagt.numerology.ui.theme.AppTheme
+import net.k1lllagt.numerology.ui.theme.NumerisTheme
+import org.koin.android.ext.android.inject
 
 class MainActivity : ComponentActivity() {
+
+    private val userPrefsRepo: UserPreferencesRepository by inject()
+
+    @OptIn(ExperimentalMaterial3WindowSizeClassApi::class)
     override fun onCreate(savedInstanceState: Bundle?) {
+        installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            MaterialTheme {
-                Surface(modifier = Modifier.fillMaxSize()) {
-                    NumerisHello()
-                }
+            val userPrefs by userPrefsRepo.userPrefs.collectAsState(initial = net.k1lllagt.numerology.data.prefs.UserPrefs())
+            val theme = try { AppTheme.valueOf(userPrefs.theme) } catch (_: Exception) { AppTheme.SYSTEM }
+            val windowSizeClass = calculateWindowSizeClass(this)
+            NumerisTheme(theme = theme) {
+                NumerisNavGraph(
+                    userPrefs       = userPrefs,
+                    windowSizeClass = windowSizeClass,
+                )
             }
         }
     }
 }
-
-@Composable
-fun NumerisHello() {
-    Box(contentAlignment = Alignment.Center, modifier = Modifier.fillMaxSize()) {
-        Text(text = "Numeris — Phase 0 gate")
-    }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun Preview() = MaterialTheme { NumerisHello() }

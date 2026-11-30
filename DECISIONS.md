@@ -11,3 +11,9 @@
 | 7 | compileSdk / targetSdk: **35** | Highest platform installed; meets current Play Console requirement |
 | 8 | Local build mode: **debug APK locally, release AAB via CI** | Signing on Termux adds complexity; CI handles signing cleanly with secrets |
 | 9 | Reused from UltimateAndroidFileManager: Gradle wrapper, CI/CD workflow structure, version set | Avoids duplicating known-working configuration |
+| 10 | `NumerologyCalculator` is a Kotlin `object` — not bound in Koin | Stateless singleton; direct call avoids unnecessary DI indirection |
+| 11 | `kotlinOptions.jvmTarget = "17"` (not `jvmToolchain(17)`) | `jvmToolchain` triggers a JVM service lookup that fails in Termux |
+| 12 | `FontVariation.weight(Int)` — not Float | Compose BOM 2024.12.01 changed the overload; `@OptIn(ExperimentalTextApi::class)` required |
+| 13 | CI `versionCode` = `github.run_number`, `versionName` = tag minus leading `v` | Monotonically increasing code with no manual bookkeeping; name matches semver |
+| 14 | Signing env vars (`NUMERIS_KEYSTORE_PATH` etc.) checked at config time | Allows unsigned debug builds locally; CI injects env vars for release only |
+| 15 | `WindowSizeClass >= Medium` → 2-column grid in ProfilesScreen | Tablets/foldables get a denser layout; all other screens remain single-column |

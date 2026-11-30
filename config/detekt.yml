@@ -1,0 +1,53 @@
+build:
+  maxIssues: 0
+
+complexity:
+  LongMethod:
+    threshold: 80          # Compose functions run long; raise threshold
+  LongParameterList:
+    functionThreshold: 8   # NumberCard / ReadingSection have many params
+  TooManyFunctions:
+    thresholdInFiles: 20
+    thresholdInClasses: 15
+    thresholdInInterfaces: 10
+    thresholdInObjects: 15
+    thresholdInEnums: 5
+
+formatting:
+  active: false            # Handled by IDE; not enforced in CI yet
+
+naming:
+  FunctionNaming:
+    functionPattern: '[a-z][a-zA-Z0-9]*'
+    # Allow `BackPressed` and similar Android lifecycle conventions
+    ignoreAnnotated:
+      - 'Composable'
+      - 'Test'
+
+style:
+  MagicNumber:
+    ignoreAnnotated:
+      - 'Composable'
+      - 'Preview'
+    ignoreNumbers:
+      - '-1'
+      - '0'
+      - '1'
+      - '2'
+      - '100'
+  UnusedImports:
+    active: true
+  ReturnCount:
+    max: 4                 # Engine reduction functions return early by design
+  WildcardImport:
+    active: true
+    excludeImports:
+      - 'androidx.compose.foundation.layout.*'
+      - 'androidx.compose.material3.*'
+      - 'androidx.compose.ui.*'
+
+potential-bugs:
+  active: true
+
+coroutines:
+  active: true
